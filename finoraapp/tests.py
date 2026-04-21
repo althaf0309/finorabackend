@@ -51,6 +51,8 @@ class FinoraApiTests(APITestCase):
 
         self.assertEqual(response.status_code, status.HTTP_200_OK)
         self.assertIn("/blog/test-blog-post", response.content.decode())
+        self.assertIn("/privacy-policy", response.content.decode())
+        self.assertIn("/terms-and-conditions", response.content.decode())
 
     def test_contact_submission_is_saved(self):
         payload = {

@@ -31,6 +31,8 @@ STATIC_SITEMAP_PATHS = [
     "/blog",
     "/contact",
     "/testimonials",
+    "/privacy-policy",
+    "/terms-and-conditions",
 ]
 
 
